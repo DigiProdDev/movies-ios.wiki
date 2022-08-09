@@ -1,5 +1,3 @@
-# Tests Style Guide
-
 ## Criação
 ### Separar comportamentos por arquivos
 Sempre que houver um `setUp` diferente, um novo arquivo deve ser criado
